@@ -1,0 +1,10 @@
+[Unit]
+Description=Periodically remove expired PeekLink previews
+
+[Timer]
+OnBootSec=5min
+OnUnitActiveSec=15min
+Unit=peeklink-cleanup.service
+
+[Install]
+WantedBy=timers.target

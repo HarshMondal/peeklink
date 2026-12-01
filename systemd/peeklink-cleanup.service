@@ -1,0 +1,6 @@
+[Unit]
+Description=Remove expired PeekLink previews
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/bin/peeklink clean
